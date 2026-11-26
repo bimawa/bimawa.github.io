@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
+    <title> - tools</title>
+    <link rel="self" type="application/atom+xml" href="https://bimawa.net/ru/tags/tools/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://bimawa.net"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2026-11-26T00:00:00+00:00</updated>
+    <id>https://bimawa.net/ru/tags/tools/atom.xml</id>
+    <entry xml:lang="ru">
+        <title>Plannotator: удобный способ обсуждать работу с AI-агентом</title>
+        <published>2026-11-26T00:00:00+00:00</published>
+        <updated>2026-11-26T00:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://bimawa.net/ru/blog/plannotator/"/>
+        <id>https://bimawa.net/ru/blog/plannotator/</id>
+        
+        <summary type="html">&lt;p&gt;Попробовал &lt;a href=&quot;https:&#x2F;&#x2F;github.com&#x2F;backnotprop&#x2F;plannotator&quot;&gt;Plannotator&lt;&#x2F;a&gt; — очень удобно. Это инструмент для ревью планов, документов и кода, который соединяет визуальные комментарии с работой AI-агента. Открываешь материал в браузере, отмечаешь нужные места и отправляешь обратную связь обратно агенту.&lt;&#x2F;p&gt;
+&lt;p&gt;В работе с AI часто не хватает именно такого взаимодействия. Агент подготовил большой план, ты согласен с большей частью, но хочешь поправить несколько конкретных пунктов. В чате приходится цитировать фрагменты и объяснять, к какому месту относится замечание. Plannotator позволяет оставить комментарий прямо там, где возник вопрос.&lt;&#x2F;p&gt;
+&lt;p&gt;Раньше я делал это в Zed: открывал текстовый файл, оставлял комментарии и отправлял их агенту в текущую сессию. В Plannotator можно не только комментировать нужные места в документации, но и задавать уточняющие вопросы в отдельном чате — например, попросить объяснить незнакомый термин или концепцию.&lt;&#x2F;p&gt;
+&lt;p&gt;Агент отвечает в небольшом чате рядом с документом, не засоряя контекст основной сессии. Это особенно удобно при работе со спецификациями и проектной документацией. Со схемами тоже: можно выделить нужный элемент и попросить агента доработать его или пояснить, как он устроен.&lt;&#x2F;p&gt;</summary>
+        
+    </entry>
+    <entry xml:lang="ru">
+        <title>SpeedReaderRust: История одной идеи</title>
+        <published>2026-07-27T05:00:00+00:00</published>
+        <updated>2026-07-27T05:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://bimawa.net/ru/blog/speedreader-rust-concept/"/>
+        <id>https://bimawa.net/ru/blog/speedreader-rust-concept/</id>
+        
+        <summary type="html">&lt;h2 id=&quot;s-chego-vsio-nachalos&quot;&gt;С чего всё началось&lt;&#x2F;h2&gt;
+&lt;p&gt;Я читаю много технической документации. SDD (Specification Driven Development), RFC, спецификации — всё это приходится проглатывать в больших объёмах. Обычное чтение глазами упирается в скорость: вы всё равно тратите время на саккады (скачки глаза от слова к слову) и регрессии (возвраты назад по строке).&lt;&#x2F;p&gt;
+&lt;p&gt;В какой-то момент я вспомнил про технику RSVP — Rapid Serial Visual Presentation. Это когда слова показываются одно за другим в одной точке экрана, а скорость задаётся количеством слов в минуту. Глазу не нужно двигаться — он просто смотрит в центр и схватывает слова.&lt;&#x2F;p&gt;</summary>
+        
+    </entry>
+    <entry xml:lang="ru">
+        <title>Forge: Когда программисты становятся менеджерами (с AI котами в помощниках)</title>
+        <published>2026-01-08T12:00:00+00:00</published>
+        <updated>2026-01-08T12:00:00+00:00</updated>
+        
+        <author>
+          <name>
+            
+              Unknown
+            
+          </name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://bimawa.net/ru/blog/forge-ai-project-management/"/>
+        <id>https://bimawa.net/ru/blog/forge-ai-project-management/</id>
+        
+        <summary type="html">&lt;h2 id=&quot;ot-bezrabotnogo-k-otkrytiiu&quot;&gt;От безработного к открытию&lt;&#x2F;h2&gt;
+&lt;p&gt;Я пока без работы, вайбкодю без остановки. И вот что заметил: программисты не вымрут, они просто теперь не нуждаются в менеджерах. &lt;strong&gt;Программисты и есть менеджеры с котами в виде AI.&lt;&#x2F;strong&gt;&lt;&#x2F;p&gt;
+&lt;p&gt;С такой мыслью я пошёл гуглить решения, ведь мысль ко мне приходит последней в мире и кто-то уже начал проект и зарабатывает деньги.&lt;&#x2F;p&gt;
+&lt;h2 id=&quot;put-k-otkrytiiu&quot;&gt;Путь к открытию&lt;&#x2F;h2&gt;
+&lt;p&gt;Наткнулся на &lt;strong&gt;auto-claude&lt;&#x2F;strong&gt;. Система, позволяющая отдельно в каждой worktree запускать агентов, чтобы они решали задачи независимо друг от друга. Ну и контекст, конечно, сохраняли.&lt;&#x2F;p&gt;
+&lt;p&gt;Думаю: &quot;Вот оно! То, что нужно!&quot;&lt;&#x2F;p&gt;
+&lt;p&gt;Но я решил не останавливаться. Пошёл в Grok, говорю: &quot;Ну-ка рынок посканируй, есть решения получше?&quot; И что вы думаете? Он нашёл таки!&lt;&#x2F;p&gt;</summary>
+        
+    </entry>
+</feed>
